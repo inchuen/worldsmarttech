@@ -1,0 +1,15 @@
+User-agent: *
+Allow: /
+Disallow: /images/
+
+# 검색엔진 수집 허용
+User-agent: Yeti
+Allow: /
+
+User-agent: Googlebot
+Allow: /
+
+User-agent: Bingbot
+Allow: /
+
+Sitemap: https://worldsmarttech.co.kr/sitemap.xml
