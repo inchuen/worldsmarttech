@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
+  <url>
+    <loc>https://worldsmarttech.co.kr/</loc>
+    <lastmod>2026-12-11</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>1.0</priority>
+    <image:image>
+      <image:loc>https://worldsmarttech.co.kr/images/ro-skid-workshop.jpg</image:loc>
+      <image:title>RO 정수설비 맞춤 제작 (공장 출고 전 시운전)</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://worldsmarttech.co.kr/images/ro-membrane-array.jpg</image:loc>
+      <image:title>대용량 RO 멤브레인 다단 설비 설치</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://worldsmarttech.co.kr/images/booster-pump-control.jpg</image:loc>
+      <image:title>인버터 부스터 펌프 및 PID 제어반 시공</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://worldsmarttech.co.kr/images/sus-manifold-4pump.jpg</image:loc>
+      <image:title>4연식 부스터 펌프 및 스텐(SUS) 매니폴드 배관</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://worldsmarttech.co.kr/images/sus-flange-valves.jpg</image:loc>
+      <image:title>스텐(SUS) 플랜지·볼밸브 정밀 배관 작업</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://worldsmarttech.co.kr/images/filtration-plant-room.jpg</image:loc>
+      <image:title>대형 스텐 여과 설비 및 기계실 배관 라인</image:title>
+    </image:image>
+  </url>
+</urlset>
